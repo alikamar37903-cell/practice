@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f4e9">
+  <meta name="description" content="Handmade crochet jackets for little days and big imaginations. Meet the Crochai collection.">
+  <title>Crochai — Handmade with a little heart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Handmade with love, shipped with care <span aria-hidden="true">♡</span></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Crochai home">crochai<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#collection">The collection</a>
+        <a href="#our-story">Our little story</a>
+        <a href="#kindness">Why Crochai</a>
+      </div>
+      <button class="bag-button" type="button" aria-label="Your bag has 0 jackets">
+        <span class="bag-icon" aria-hidden="true">♡</span>
+        <span>Bag <span class="bag-count" id="bag-count" aria-live="polite">0</span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="flower-mark" aria-hidden="true">✿</span> Little knits, lots of love</span>
+        <h1>Made by hand.<br><em>Made for her.</em></h1>
+        <p>Meet the cardigan she'll reach for on every adventure. Each little flower is stitched with love, one loop at a time.</p>
+        <a class="button button-dark" href="#collection">Find her favorite <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-flower" aria-hidden="true">✿</span><span>Soft yarn. Happy days.<br><strong>Always one of a kind.</strong></span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="hero-photo">
+          <img src="images/rose-cardigan.png" alt="Ivory handmade crochet cardigan with bright red rose appliqués">
+        </div>
+        <div class="photo-caption"><span>THE ROSIE CARDIGAN</span><span>HANDMADE WITH LOVE ♡</span></div>
+        <span class="hero-sticker" aria-label="Made for little moments">made<br>for little<br><em>moments</em></span>
+        <span class="hero-doodle doodle-one" aria-hidden="true">✳</span>
+        <span class="hero-doodle doodle-two" aria-hidden="true">✿</span>
+      </div>
+      <span class="hero-side-note" aria-hidden="true">A LITTLE MAGIC IN EVERY STITCH</span>
+    </section>
+
+    <div class="ticker" aria-label="Made slowly, worn joyfully, loved forever">
+      <div class="ticker-track" aria-hidden="true">
+        <span>Made slowly</span><i>✿</i><span>Worn joyfully</span><i>✿</i><span>Loved forever</span><i>✿</i>
+        <span>Made slowly</span><i>✿</i><span>Worn joyfully</span><i>✿</i><span>Loved forever</span><i>✿</i>
+      </div>
+    </div>
+
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">A little something special</span>
+            <h2>Pick her <em>favorite.</em></h2>
+          </div>
+          <p>Thoughtful little details, cozy yarn, and a whole lot of personality. Find the one that feels just like her.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <a class="product-image image-rose" href="#our-story" aria-label="Meet the Rosie Bloom jacket">
+              <img src="images/rose-cardigan.png" alt="Cream crochet jacket covered in red rose details" loading="lazy">
+              <span class="product-label">The sweetest classic</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="product-info">
+              <div><h3>Rosie Bloom</h3><p>Ivory · Rose red</p></div>
+              <strong class="price">$68</strong>
+            </div>
+            <button class="add-button" type="button">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+
+          <article class="product-card reveal">
+            <a class="product-image image-blush" href="#our-story" aria-label="Meet the Petal Party jacket">
+              <img src="images/blush-cardigan.png" alt="Soft blush crochet jacket with tiny red and green flowers" loading="lazy">
+              <span class="product-label">A little extra lovely</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="product-info">
+              <div><h3>Petal Party</h3><p>Blush pink · Wildflower</p></div>
+              <strong class="price">$72</strong>
+            </div>
+            <button class="add-button" type="button">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+
+          <article class="product-card reveal">
+            <a class="product-image image-daisy" href="#our-story" aria-label="Meet the Daisy Day jacket">
+              <img src="images/daisy-cardigan.png" alt="Forest green crochet cardigan with cheerful white daisies" loading="lazy">
+              <span class="product-label">Made for sunny days</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="product-info">
+              <div><h3>Daisy Day</h3><p>Garden green · Daisy</p></div>
+              <strong class="price">$70</strong>
+            </div>
+            <button class="add-button" type="button">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+        </div>
+        <p class="collection-footnote reveal"><span aria-hidden="true">✿</span> Every jacket is lovingly handmade, so tiny differences make yours extra special.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="our-story">
+      <div class="container story-layout">
+        <div class="story-image reveal">
+          <img src="images/blush-cardigan.png" alt="Hand-crocheted blush jacket with colorful flower details" loading="lazy">
+          <span class="story-stamp">stitched<br>with <em>love</em></span>
+        </div>
+        <div class="story-copy reveal">
+          <span class="eyebrow">Small stitches, big heart</span>
+          <h2>Not just a jacket.<br><em>A little keepsake.</em></h2>
+          <p>Crochai began with a simple idea: make the kind of clothes that feel like a hug. Every flower, every soft stitch, is made by hand for the curious, the kind, and the wonderfully one-of-a-kind.</p>
+          <p>Because the best outfits aren't just worn. They're remembered.</p>
+          <a class="text-link" href="#kindness">A little more about us <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="kindness-section" id="kindness">
+      <div class="container">
+        <div class="kindness-intro reveal">
+          <span class="eyebrow">The Crochai promise</span>
+          <h2>Made with care.<br><em>Meant to be loved.</em></h2>
+        </div>
+        <div class="promise-grid">
+          <article class="promise-card reveal">
+            <span class="promise-icon" aria-hidden="true">✿</span>
+            <h3>Handmade, always</h3>
+            <p>No factory lines here. Every tiny detail is made slowly and thoughtfully by hand.</p>
+          </article>
+          <article class="promise-card reveal">
+            <span class="promise-icon" aria-hidden="true">♡</span>
+            <h3>Soft as a cuddle</h3>
+            <p>Cozy, gentle yarn and happy little flowers for all-day play and snuggles.</p>
+          </article>
+          <article class="promise-card reveal">
+            <span class="promise-icon" aria-hidden="true">✧</span>
+            <h3>One of a kind</h3>
+            <p>Each jacket has its own handmade charm, just like the little person wearing it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-content reveal">
+        <span class="closing-flower" aria-hidden="true">✿</span>
+        <span class="eyebrow">A little love, all wrapped up</span>
+        <h2>Here's to being<br><em>perfectly her.</em></h2>
+        <a class="button button-cream" href="#collection">Shop the jackets <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="closing-decoration decoration-left" aria-hidden="true">✿</span>
+      <span class="closing-decoration decoration-right" aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">crochai<span>.</span></a>
+      <p>Made by hand, for her little world. <span aria-hidden="true">♡</span></p>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> Crochai. Made with love, always.</div>
+  </footer>
+</body>
+</html>
